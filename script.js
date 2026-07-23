@@ -6,7 +6,7 @@ function login() {
         alert("Login berhasil!");
 
         // Redirect ke Google Sites
-        window.location.href = "https://sites.google.com/view/pauddasmen-muntilan-keren";
+        window.location.href = "https://sites.google.com/view/pauddasmen-muntilan-ceria";
         
     } else {
         alert("Username atau Password salah!");
